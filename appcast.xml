@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Double Command</title>
+    <link>https://raw.githubusercontent.com/cgpathos/double-command/main/appcast.xml</link>
+    <description>Double Command updates</description>
+    <language>ko</language>
+    <item>
+      <title>Version 0.2.0</title>
+      <pubDate>Thu, 03 Dec 2026 14:55:46 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>한국어</h3>
+<ul>
+<li>오른쪽 ⌘에 다른 수정키만 함께 눌렸을 때(왼쪽 ⌘+오른쪽 ⌘, ⇧+오른쪽 ⌘ 등)도 한/영 전환</li>
+<li>앱 내 업데이트 추가: 하루 한 번 자동으로 확인하고, 메뉴의 &quot;업데이트 확인…&quot;으로 바로 확인할 수 있음. 이 버전까지는 brew 또는 DMG로 설치해야 하며, 다음 버전부터 앱 안에서 업데이트됨</li>
+</ul>
+<h3>English</h3>
+<ul>
+<li>Tapping the right ⌘ together with only other modifier keys (left ⌘ + right ⌘, ⇧ + right ⌘, etc.) now switches input</li>
+<li>Added in-app updates: checks once a day automatically, or use &quot;업데이트 확인…&quot; (Check for Updates) in the menu. Install this version via brew or the DMG; later versions update from within the app</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/cgpathos/double-command/releases/download/v0.2.0/DoubleCommand-0.2.0.zip" sparkle:edSignature="yohNPq597GJkWGPHAmDdFH9/uVjfqP+Jq55+JNhWtsWwiup4sSOMHwKrelgnw6PjwaQFvzJj7YOlFLouC8TnCQ==" length="1756948" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
